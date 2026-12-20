@@ -1,0 +1,4 @@
+/* Rigor's site: the colours both pages share, and Inter (OFL, its licence beside it) */
+@font-face { font-family: 'Inter'; src: url('fonts/InterVariable.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+:root { --canvas: #e9eaec; --pane: #ffffff; --pane-2: #f7f7f8; --ink: #1b1b1f; --ink-2: #4a4a52; --ink-3: #84848e; --etch-cut: rgba(0, 0, 0, 0.08); --etch-lip: rgba(255, 255, 255, 0.8); --ease: cubic-bezier(0.16, 1, 0.3, 1); }
+[data-theme=dark] { --canvas: #161819; --pane: #202427; --pane-2: #272b2f; --ink: #ececf1; --ink-2: #b6b6bf; --ink-3: #858590; --etch-cut: rgba(0, 0, 0, 0.45); --etch-lip: rgba(255, 255, 255, 0.06); }

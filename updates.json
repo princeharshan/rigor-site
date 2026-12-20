@@ -1,0 +1,11 @@
+{
+  "_readme": [
+    "Rigor reads this once a day to learn whether there is a new version. It reads schema, latest and announcements, and skips every other key, this one too.",
+    "No release yet: latest is null, and every copy says nothing.",
+    "For a release, paste the latest object mac/release.sh prints, here and in appcast.xml in the same push. build is a whole number, never in quotes.",
+    "To pull a bad release, point latest back at the build before it."
+  ],
+  "schema": 1,
+  "latest": null,
+  "announcements": []
+}

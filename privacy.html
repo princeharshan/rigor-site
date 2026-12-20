@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Rigor</title>
+<meta name="description" content="Where your boards live, what leaves your Mac, and who it goes to.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+<style>
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 400 16px/1.6 Inter, system-ui, sans-serif; letter-spacing: -.006em; -webkit-font-smoothing: antialiased; font-feature-settings: 'cv11', 'ss01'; }
+  main { max-width: 620px; margin: 0 auto; padding: 48px 22px 96px; }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-color: var(--ink-3); }
+  a:hover, a:focus-visible { text-decoration-color: currentColor; outline: 0; }
+  .mark { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; font-size: 14px; color: var(--ink-2); text-decoration: none; } .mark img { width: 20px; height: 20px; border-radius: 6px; }
+  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.025em; font-weight: 600; margin: 56px 0 12px; }
+  h2 { font-size: 17px; line-height: 1.4; font-weight: 600; margin: 36px 0 6px; }
+  p { margin: 0 0 12px; color: var(--ink-2); text-wrap: pretty; overflow-wrap: anywhere; }
+</style>
+<script>
+const dark = matchMedia('(prefers-color-scheme: dark)'), theme = () => { document.documentElement.dataset.theme = dark.matches ? 'dark' : 'light'; };
+theme(); dark.addEventListener('change', theme);
+</script>
+</head>
+<body>
+<main>
+  <a class="mark" href="./"><img src="icon.svg" alt="">Rigor</a>
+  <h1>Privacy</h1>
+  <p>Your boards live on your Mac. Rigor has no server and no account, and it doesn’t track what you do. This page lists everything that can leave your Mac, and who gets it.</p>
+
+  <h2>Your boards</h2>
+  <p>Boards, files and what you asked Rigor to remember are kept in a folder in your home folder, .rigor. We can’t see them.</p>
+
+  <h2>Your agent</h2>
+  <p>Rigor thinks with the agent you pick in Settings: a coding agent on your Mac, like Claude Code or Codex, your own key with Anthropic, OpenAI or Google, or an agent you connect. When you ask it something, it gets your question and what it needs to answer, which can be words and pictures from that space, your files in it, and what it reads from the things you connected. That goes to the company behind your agent, on your own account and under their terms. We’re not in between.</p>
+  <p>Nothing goes to an agent until the first time you ask for something. After that, Rigor also calls it on its own while it’s open, for things like spotting what you might have missed, summing up long cards and keeping its own write-ups current. If you never use the agent, nothing goes to one.</p>
+  <p>A coding agent can also open web pages and run commands as it works. If you use your own key, Rigor keeps it in a file on your Mac that only your Mac user can read, and sends it only to the company it’s for.</p>
+
+  <h2>Web pages, videos and posts</h2>
+  <p>When you add a link, point at one, or the agent cites one, Rigor fetches that page from your Mac to show its title, picture and icon, as a browser would. For some pages it uses Chrome, if you have it, in a hidden window that isn’t signed in as you. That’s also how it reads a YouTube video’s transcript.</p>
+  <p>YouTube, TikTok and Vimeo videos play from those sites, and X and Instagram posts are fetched from theirs. Each site sees that your Mac asked, and for which page. A link or a map you open goes to your browser.</p>
+  <p>A small app on your board can fetch from the sites listed on it, and no others.</p>
+
+  <h2>Your data and services</h2>
+  <p>When you connect a database, Rigor reads it from your Mac and never changes it. When you connect a service, Rigor talks to it from your Mac and does only what you allow. Passwords and tokens for both are kept in your Mac’s Keychain. What comes back can go to your agent when it’s needed for an answer.</p>
+  <p>If you link a GitHub repo or your team’s folder, Rigor reads it with the GitHub sign-in already on your Mac. If your team’s own rules there say where memories are kept, Rigor can save a copy there of something you asked it to remember about how you work. On GitHub, that’s a branch and a pull request your team can see.</p>
+
+  <h2>Checking for updates</h2>
+  <p>Once a day, Rigor reads one small file from this site to see if there’s a new version. Everyone gets the same file, and the request doesn’t say who you are, your version or your key. When you press Update, Rigor downloads the new version from GitHub.</p>
+
+  <h2>Buying and unlocking</h2>
+  <p>Buying happens on <a href="https://polar.sh">Polar</a>, which takes the payment and emails you a key. Rigor never sees your card.</p>
+  <p>When you unlock Rigor, it sends Polar your key and a label for this Mac: its model and a short code that tells it apart from your other Mac. When you release this Mac, it sends the key again so Polar can free the slot. It doesn’t contact Polar at any other time. The key is kept in your Mac’s Keychain.</p>
+
+  <h2>This site</h2>
+  <p>No cookies, no analytics and nothing from other sites. GitHub hosts it and the downloads, and, like any web host, sees the address your request came from.</p>
+</main>
+</body>
+</html>

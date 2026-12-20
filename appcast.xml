@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What Rigor installs from when someone presses Update. updates.json says a new version exists; this says where it is.
+  Both change in the same push, or the app offers an update it then can't find.
+
+  mac/release.sh prints the <item> to paste in, newest first. sparkle:version is the build number, the one the app
+  compares; sparkle:shortVersionString is the version people see. The signature covers the exact .dmg on the release.
+  With no <item>, as now, there is no update.
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Rigor</title>
+    <link>https://princeharshan.github.io/rigor-site/appcast.xml</link>
+    <description>Updates for Rigor.</description>
+    <language>en</language>
+  </channel>
+</rss>
