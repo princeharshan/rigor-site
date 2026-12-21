@@ -6,6 +6,6 @@
     "To pull a bad release, point latest back at the build before it."
   ],
   "schema": 1,
-  "latest": { "version": "0.1.38", "build": 2, "url": "https://github.com/princeharshan/rigor-site/releases/download/v0.1.38/Rigor-0.1.38.dmg", "notes": "" },
+  "latest": { "version": "0.1.39", "build": 3, "url": "https://github.com/princeharshan/rigor-site/releases/download/v0.1.39/Rigor-0.1.39.dmg", "notes": "" },
   "announcements": []
 }
