@@ -5,7 +5,7 @@
 
   mac/release.sh prints the <item> to paste in, newest first. sparkle:version is the build number, the one the app
   compares; sparkle:shortVersionString is the version people see. The signature covers the exact .dmg on the release.
-  With no <item>, as now, there is no update.
+  With no <item>, there is no update.
 -->
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
@@ -13,5 +13,13 @@
     <link>https://buildwithrigor.com/appcast.xml</link>
     <description>Updates for Rigor.</description>
     <language>en</language>
+    <item>
+      <title>Rigor 0.1.37</title>
+      <pubDate>Mon, 21 Dec 2026 00:15:27 -0500</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/princeharshan/rigor-site/releases/download/v0.1.37/Rigor-0.1.37.dmg" type="application/octet-stream" sparkle:edSignature="b2bRe2mAMsZOxPjVrsGVsFTIcA+8PsEKHwxG/N5y8Ggby2gq79KbLGU4IPbHR0d/0FRfhgPJHQtRCu+do2ZHDA==" length="50592139" />
+    </item>
   </channel>
 </rss>
