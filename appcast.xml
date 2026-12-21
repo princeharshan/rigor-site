@@ -10,7 +10,7 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Rigor</title>
-    <link>https://princeharshan.github.io/rigor-site/appcast.xml</link>
+    <link>https://buildwithrigor.com/appcast.xml</link>
     <description>Updates for Rigor.</description>
     <language>en</language>
   </channel>
