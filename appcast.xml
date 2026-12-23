@@ -14,6 +14,14 @@
     <description>Updates for Rigor.</description>
     <language>en</language>
     <item>
+      <title>Rigor 0.1.41</title>
+      <pubDate>Wed, 23 Dec 2026 02:42:42 -0500</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/princeharshan/rigor-site/releases/download/v0.1.41/Rigor-0.1.41.dmg" type="application/octet-stream" sparkle:edSignature="jzhkZ6Y+B3Y+pvkHOCLZArux3AZwcwCp5tNPr4Efz1wCW326SLDmklG2k7ufwP91z55um53E52AIzDq2Aq4wAQ==" length="50830644" />
+    </item>
+    <item>
       <title>Rigor 0.1.40</title>
       <pubDate>Tue, 22 Dec 2026 23:57:13 -0500</pubDate>
       <sparkle:version>4</sparkle:version>
